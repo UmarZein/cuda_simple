@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.8)
+project(cuda_simple LANGUAGES CXX CUDA)
+
+enable_language("CUDA")
+
+# Set C++ standard
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Add the CUDA executable, specifying the .cu source file
+add_executable(${PROJECT_NAME} src/main.cu)
+
+# Optional: Set CUDA compilation flags
+set(CMAKE_CUDA_FLAGS "${CMAKE_CUDA_FLAGS} --expt-relaxed-constexpr")
+
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+set_target_properties(cuda_simple PROPERTIES
+    CUDA_SEPARABLE_COMPILATION ON
+    CUDA_ARCHITECTURES 75
+)

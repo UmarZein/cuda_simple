@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "C:/Users/umarzein/Desktop/cudaprog/simple",
+    "arguments": [
+      "C:/Program Files/LLVM/bin/clang-cl.exe",
+      "-x",
+      "cuda",
+      "-std:c++17",
+      "--cuda-path=C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.0",
+      "--cuda-gpu-arch=sm_75",
+      "-I",
+      "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include",
+      "-I",
+      "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt",
+      "-I",
+      "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
+      "-I",
+      "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/um",
+      "-I",
+      "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.0/include",
+      "-I",
+      "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.0/targets/x86_64-windows/include",
+      "--driver-mode=cl"
+    ],
+    "file": "C:/Users/umarzein/Desktop/cudaprog/simple/main.cu"
+  }
+]

@@ -1,0 +1,6 @@
+bin/
+.cache/
+build/
+***/*.exe
+***/*.lib
+***/*.out
