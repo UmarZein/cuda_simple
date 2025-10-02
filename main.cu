@@ -1,4 +1,5 @@
 #include<iostream>
+#include "lswe.cu"
 
 // CUDA kernel
 __global__ void addKernel(int *c, const int *a, const int *b) {
